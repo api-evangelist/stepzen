@@ -94,19 +94,25 @@ GraphQL schemas.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Stepzen Agentic Access](https://apis.io/agentic-access/stepzen/stepzen-agentic-access/)
+- [StepZen Agentic Access](https://apis.io/agentic-access/stepzen/stepzen-agentic-access/)
 
-#### JSON Schema (1)
+#### JSON Schema (7)
 
 The data models the API reads and writes.
 
+- [Account](https://apis.io/schemas/stepzen/stepzen-account/)
+- [ApiKey](https://apis.io/schemas/stepzen/stepzen-api-key/)
+- [ApiKeysListResponse](https://apis.io/schemas/stepzen/stepzen-api-keys-list-response/)
+- [CreateApiKeyRequest](https://apis.io/schemas/stepzen/stepzen-create-api-key-request/)
+- [CreateEndpointRequest](https://apis.io/schemas/stepzen/stepzen-create-endpoint-request/)
 - [StepZen Endpoint](https://apis.io/schemas/stepzen/stepzen-endpoint/)
+- [EndpointsListResponse](https://apis.io/schemas/stepzen/stepzen-endpoints-list-response/)
 
 #### JSON Structure (1)
 
 Data models expressed in JSON Structure.
 
-- [Stepzen Endpoint Structure](https://apis.io/json-structure/stepzen/stepzen-endpoint-structure/)
+- [StepZen Endpoint Structure](https://apis.io/json-structure/stepzen/stepzen-endpoint-structure/)
 
 #### JSON-LD (1)
 
@@ -124,7 +130,7 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Stepzen List Endpoints Example](https://apis.io/examples/stepzen/stepzen-list-endpoints-example/)
+- [StepZen List Endpoints Example](https://apis.io/examples/stepzen/stepzen-list-endpoints-example/)
 
 #### Collections (4)
 
@@ -146,26 +152,26 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Stepzen Authentication](https://apis.io/security/stepzen/stepzen-authentication/)
-- [Stepzen Domain Security](https://apis.io/security/stepzen/stepzen-domain-security/)
+- [StepZen Authentication](https://apis.io/security/stepzen/stepzen-authentication/)
+- [StepZen Domain Security](https://apis.io/security/stepzen/stepzen-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Stepzen Plans Pricing](https://apis.io/plans/stepzen/stepzen-plans-pricing/)
+- [StepZen Plans Pricing](https://apis.io/plans/stepzen/stepzen-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Stepzen Rate Limits](https://apis.io/rate-limits/stepzen/stepzen-rate-limits/)
+- [StepZen Rate Limits](https://apis.io/rate-limits/stepzen/stepzen-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Stepzen Finops](https://apis.io/finops/stepzen/stepzen-finops/)
+- [StepZen Finops](https://apis.io/finops/stepzen/stepzen-finops/)
 
 ## Where to find this API
 
@@ -173,22 +179,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://stepzen.com/)
 - [Documentation](https://stepzen.com/docs)
+- [Getting started](https://developer.ibm.com/search?q=getting%20started)
 - [GitHub](https://github.com/stepzen-dev)
 
 ## API Evangelist rating
 
-**Kin Score 30.1** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 30.4** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 55.6 |
+| Contract quality | 60.6 |
 | Contract governance | 13.6 |
-| Operational transparency | 10.5 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 32.1 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 19.6** — agent-aware
+**Agent readiness 24.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -198,7 +205,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -213,8 +220,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/stepzen/](https://apis.io/providers/stepzen/).
 
